@@ -28,8 +28,6 @@ python -c "import nltk; nltk.download('wordnet'); nltk.download('omw-1.4')"
 
 ## Data Preparation
 
-LANE is dataset-agnostic and works with any text classification dataset (including all benchmarks evaluated in the paper: Empathetic Dialogues, GoEmotions, ISEAR, CancerEMO, RCV1, SciHTC, SST-5, Amazon Review, Yelp Review, and Yahoo Answers).
-
 Place your dataset splits in a directory using CSV, TSV, JSON, or JSONL format:
 
 ```text
